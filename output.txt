@@ -1,0 +1,4 @@
+CUDA PARALLEL MERGE SORT
+Input size: 100000
+First 10 sorted elements: 0 2 2 3 3 8 9 11 11 15 
+Validation: PASSED
